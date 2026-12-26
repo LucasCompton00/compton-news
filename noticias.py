@@ -1,0 +1,42 @@
+noticias = [
+    {
+        "id": 1,
+        "titulo": "Projeto comunitário recebe novo apoio",
+        "categoria": "Comunidade",
+        "sentimento": "positivo",
+        "resumo": "A iniciativa ganhou recursos para ampliar suas atividades sociais.",
+        "fonte": "Compton News",
+    },
+    {
+        "id": 2,
+        "titulo": "Equipe local conquista campeonato",
+        "categoria": "Esportes",
+        "sentimento": "positivo",
+        "resumo": "O time venceu a final e levou o troféu da competição.",
+        "fonte": "Compton News",
+    },
+    {
+        "id": 3,
+        "titulo": "Prefeitura anuncia horário de atendimento",
+        "categoria": "Serviços públicos",
+        "sentimento": "neutro",
+        "resumo": "Os novos horários entram em vigor na próxima semana.",
+        "fonte": "Compton News",
+    },
+    {
+        "id": 4,
+        "titulo": "Pesquisa apresenta dados sobre transporte",
+        "categoria": "Mobilidade",
+        "sentimento": "neutro",
+        "resumo": "O estudo reúne informações sobre o uso dos meios de transporte.",
+        "fonte": "Compton News",
+    },
+    {
+        "id": 5,
+        "titulo": "Chuva intensa causa transtornos na cidade",
+        "categoria": "Clima",
+        "sentimento": "negativo",
+        "resumo": "Alagamentos interromperam vias e afetaram o trânsito local.",
+        "fonte": "Compton News",
+    },
+]

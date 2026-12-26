@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+
+# Ambiente virtual
+.venv/
+venv/
+
+# Variáveis de ambiente
+.env
+
+# macOS
+.DS_Store
+
+# VS Code
+.vscode/
+
+# Ferramentas de modernização
+.github/modernize/
