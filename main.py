@@ -1,10 +1,11 @@
 from noticias import noticias
 from filtros import filtrar_por_sentimento
 from selecao import selecionar_noticia_aleatoria
+from sentimento import Sentimento
 
 
-def main():
-    sentimento = "positivo"
+def main() -> None:
+    sentimento = Sentimento.POSITIVO
 
     resultados = filtrar_por_sentimento(noticias, sentimento)
     noticia = selecionar_noticia_aleatoria(resultados)

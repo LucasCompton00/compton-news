@@ -1,7 +1,9 @@
-def filtrar_por_sentimento(noticias, sentimento):
-    sentimentos_permitidos = ["positivo", "neutro", "negativo"]
+from sentimento import Sentimento
 
-    if sentimento not in sentimentos_permitidos:
+
+def filtrar_por_sentimento(noticias: list[dict], sentimento: Sentimento) -> list[dict]:
+
+    if sentimento not in Sentimento:
         return []
 
     noticias_filtradas = []
