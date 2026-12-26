@@ -1,5 +1,5 @@
 # ☕ Compton News
-
+[![Python Tests](https://github.com/LucasCompton00/compton-news/actions/workflows/tests.yml/badge.svg)](https://github.com/LucasCompton00/compton-news/actions/workflows/tests.yml)
 Aplicação em Python para seleção de notícias com base
 nas preferências de sentimento do leitor.
 
